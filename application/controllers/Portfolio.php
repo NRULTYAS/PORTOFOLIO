@@ -25,9 +25,9 @@ class Portfolio extends CI_Controller {
 			// Access key Web3Forms untuk form kontak (tempel access key aslimu di sini)
 			'web3forms_key' => 'ISI_ACCESS_KEY_DI_SINI',
 
-			// 1. IDENTITAS & PROFIL (ganti 'Nama Kamu' dan 'email' sesuai data asli)
+			// 1. IDENTITAS & PROFIL (ganti 'Nurul Setianingtyas Raharjo' dan 'email' sesuai data asli)
 			'profile' => array(
-				'brand'           => 'NRULTYAS',
+				'brand'           => 'Nurul Setianingtyas Raharjo',
 				'name'            => 'Nurul Setianingtyas Raharjo',
 				'roles'           => array(
 					'Frontend Developer',
