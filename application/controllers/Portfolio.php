@@ -27,7 +27,7 @@ class Portfolio extends CI_Controller {
 
 			// 1. IDENTITAS & PROFIL (ganti 'Nama Kamu' dan 'email' sesuai data asli)
 			'profile' => array(
-				'brand'           => 'Nama Kamu',
+				'brand'           => 'NRULTYAS',
 				'name'            => 'Nurul Setianingtyas Raharjo',
 				'roles'           => array(
 					'Frontend Developer',
