@@ -27,7 +27,7 @@ class Portfolio extends CI_Controller {
 
 			// 1. IDENTITAS & PROFIL (ganti 'Nurul Setianingtyas Raharjo' dan 'email' sesuai data asli)
 			'profile' => array(
-				'brand'           => 'Nurul Setianingtyas Raharjo',
+				'brand'           => 'NRULTYAS',
 				'name'            => 'Nurul Setianingtyas Raharjo',
 				'roles'           => array(
 					'Frontend Developer',
@@ -84,7 +84,7 @@ class Portfolio extends CI_Controller {
 				),
 			),
 
-			// 4. DAFTAR 4 PROYEK (ganti title, summary, tech, demo_url, & repo_url)
+			// 4. DAFTAR 4 PROYEK (ganti title, summary, tech, & repo_url)
 			'projects' => array(
 				array(
 					'title'    => 'Traditional Indonesian Snacks E-Commerce – Content-Based Filtering & UCD',
@@ -92,7 +92,6 @@ class Portfolio extends CI_Controller {
 					'image'    => 'assets/img/Gambar1.jpg',
 					'summary'  => 'An Indonesian traditional snack ordering system featuring personalized product recommendations using Content-Based Filtering and a user-centered design approach.',
 					'tech'     => array('PHP', 'CSS', 'JavaScript'),
-					'demo_url' => '#contact',
 					'repo_url' => 'https://github.com/NRULTYAS/NINGNONG2.git',
 				),
 				array(
@@ -101,7 +100,6 @@ class Portfolio extends CI_Controller {
 					'image'    => 'assets/img/Gambar2.jpg',
 					'summary'  => 'A web-based training registration system designed to simplify participant registration and training management at PT Techno Multi Utama.',
 					'tech'     => array('PHP', 'CodeIgniter', 'MySQL'),
-					'demo_url' => '#contact',
 					'repo_url' => 'https://github.com/NRULTYAS/TMU-FINAL.git',
 				),
 				array(
@@ -110,7 +108,6 @@ class Portfolio extends CI_Controller {
 					'image'    => 'assets/img/Gambar3.jpg',
 					'summary'  => 'A school profile website providing information about SDN Kertajaya 1, including school profiles, activities, and educational information.',
 					'tech'     => array('Laravel', 'MySQL', 'CSS'),
-					'demo_url' => '#contact',
 					'repo_url' => 'https://github.com/NRULTYAS/NRULTYAS.github.io.git',
 				),
 				array(
@@ -119,7 +116,6 @@ class Portfolio extends CI_Controller {
 					'image'    => 'assets/img/Gambar4.jpg',
 					'summary'  => 'A web-based car showroom platform designed to showcase vehicle collections, specifications, and details through an interactive browsing experience.',
 					'tech'     => array('PHP', 'MySQL', 'JavaScript'),
-					'demo_url' => '#contact',
 					'repo_url' => 'https://github.com/NRULTYAS/autovista-showroom.git',
 				),
 			),

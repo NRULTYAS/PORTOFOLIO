@@ -51,9 +51,6 @@
 							<?php endforeach; ?>
 						</div>
 						<div class="project-links">
-							<a href="<?php echo html_escape($project['demo_url']); ?>"
-							   class="btn btn-sm btn-primary"
-							   <?php echo (strpos($project['demo_url'], 'http') === 0) ? 'target="_blank" rel="noopener noreferrer"' : ''; ?>>Lihat Demo</a>
 							<a href="<?php echo html_escape($project['repo_url']); ?>"
 							   class="btn btn-sm btn-outline"
 							   target="_blank"
