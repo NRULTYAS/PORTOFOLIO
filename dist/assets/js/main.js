@@ -10,6 +10,16 @@
 	const THEME_STORAGE_KEY = 'portfolio-theme';
 	const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+	if ('scrollRestoration' in window.history) {
+		window.history.scrollRestoration = 'manual';
+	}
+
+	window.addEventListener('load', function () {
+		if (!window.location.hash) {
+			window.scrollTo(0, 0);
+		}
+	});
+
 	document.addEventListener('DOMContentLoaded', function () {
 		initThemeToggle();
 		initNameTyping();
